@@ -12,13 +12,12 @@ On a `Sign Up` modal:
 
 ## **Login**
 
-As an existing user that is currently signed out, I should be able to clearly see a “Login” button which leads to a login modal.
+As an existing user that is currently signed out, I would like to see a “Login” button which allows me to sign into my existing account.
 On the login page:
-* Should contain styled fields for login email and password.
-* Successful login should redirect to the home page, where the user should see their workspace(s).
-* Unsuccessful login should render descriptive errors on the form that clearly informs the user how to fix their errors.
-* Upon successful login, the user should no longer see the “Login” button.
-* There should be an option on the form to continue as a Demo User.
+* I would like to enter my email and password.
+* When I login I want to be redirected to the home page, where I can see listings.
+* If the login is Unsuccessful I want to see descriptive errors on the form that clearly informs me how to correct them.
+* Upon successful login, I would like to see a user icon instead of a `Login` button.
 ***
 ## **Logout**
 
