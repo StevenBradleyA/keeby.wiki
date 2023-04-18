@@ -3,4 +3,14 @@
 
 # Backend Routes
 
-## Users
+### Users
+
+```bash
+GET /api/users/
+```
+* Returns the information for all users
+
+
+```bash
+GET /api/users/:id
+```
