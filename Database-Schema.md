@@ -60,5 +60,19 @@
 
 * Delete a comment
 
+### Likes
 
+
+`GET /api/comments/`
+
+* Returns all the likes for every comment
+
+
+`POST /api/comments/:id/like`
+
+* Create a like
+
+`DELETE /api/comments/:id/like`
+
+* Delete a like
 
