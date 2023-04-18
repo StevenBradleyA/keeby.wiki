@@ -5,18 +5,13 @@
 
 ### Users
 
-
-`GET /api/users/`
-
-* Returns the information for all users
-
 `GET /api/users/:id`
 
 * Returns the information for one user
 
 ### Listings
 
-`GET /api/listings/`
+`GET /api/listings`
 
 * Returns all listings
 
@@ -24,7 +19,7 @@
 
 * Returns the information for a single listing
 
-`POST /api/listings/:id`
+`POST /api/listings`
 
 * Create a new listing
 
@@ -40,15 +35,15 @@
 
 ### Comments
 
-`GET /api/comments/`
+`GET /api/listing/:id/comments`
 
-* Returns all comments for a listing
+* Returns all comments and likes for a listing
 
 `GET /api/comments/:id`
 
-* Returns the a single comment
+* Returns a single comment and its likes
 
-`POST /api/comments/:id`
+`POST /api/listing/:id/comments`
 
 * Create a comment
 
@@ -63,9 +58,10 @@
 ### Likes
 
 
-`GET /api/comments/`
+`GET /api/listings/:id/comments`
 
-* Returns all the likes for every comment
+* Returns all the likes for every comment on a listing
+** same as GET comments
 
 
 `POST /api/comments/:id/like`
