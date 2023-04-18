@@ -5,7 +5,7 @@
 
 ### Users
 
-```bash
+```
 GET /api/users/
 ```
 * Returns the information for all users
