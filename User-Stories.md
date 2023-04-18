@@ -1,4 +1,4 @@
-## **Sign up**
+## Sign up
 
 As a new user, I would like to be able to make a new account. I would like to see a `Sign Up` button which allows me to fill out my information.
 
@@ -10,7 +10,7 @@ On a `Sign Up` modal:
 * Upon successful sign up and subsequent login, I would like to see a profile icon instead of a “Sign Up” button.
 ***
 
-## **Login**
+## Login
 
 As an existing user that is currently signed out, I would like to see a `Login` button which allows me to sign into my existing account.
 On a `login` modal:
@@ -19,15 +19,17 @@ On a `login` modal:
 * If the login is Unsuccessful I want to see descriptive errors on the form that clearly informs me how to correct them.
 * Upon successful login, I would like to see a user icon instead of a `Login` button.
 ***
-## **Logout**
+## Logout
 
 As a logged in user I want to be able to log out of my account through clicking on a profile icon in the nav bar.
 * I would still like to browse the site and click on listings when logged out.
 ***
 
-##Search Bar
+## Search Bar
 
 On every page I would like to be able to search for the name of a keyboard so that I can browse listings with the product of my interest.
+
+## Profile 
 
 
 ## Homepage
@@ -36,7 +38,7 @@ On the homepage I would like to be able to browse all the listings. I would like
 
 
 
-
+## Specific Listing
 ## **Full Feature: Comments**
 
 As a signed in user I should see a comments on a listing. 
