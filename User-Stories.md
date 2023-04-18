@@ -12,8 +12,8 @@ On a `Sign Up` modal:
 
 ## **Login**
 
-As an existing user that is currently signed out, I would like to see a “Login” button which allows me to sign into my existing account.
-On the login page:
+As an existing user that is currently signed out, I would like to see a `Login` button which allows me to sign into my existing account.
+On a `login` modal:
 * I would like to enter my email and password.
 * When I login I want to be redirected to the home page, where I can see listings.
 * If the login is Unsuccessful I want to see descriptive errors on the form that clearly informs me how to correct them.
@@ -21,20 +21,20 @@ On the login page:
 ***
 ## **Logout**
 
-A signed in user should clearly see a Logout button which prompts a warning if the user really wants to logout.
-* The button should not be visible to non-logged-in users.
+As a logged in user I want to be able to log out of my account through clicking on a profile icon in the nav bar.
+* I would still like to browse the site and click on listings when logged out.
 ***
 
+## **Search Bar**
 
-## **Full Feature: Listings**
+On every page I would like to be able to search for the name of a keyboard so I can see any current listings of my product of interest
 
-The user will be able to see all listings. Once logged in, the user will be able to click a button that opens a modal allowing them to create a listing 
-Listings  
-* Create a listing.
-* Read all of the listings.
-* Edit their own listing name/price. 
-* Delete their listing. 
-***
+
+## **Homepage**
+
+On the homepage I would like to be able to browse all the listings. I would like to see a display image, price and brief description for each one. Additionally, I would like to see a slideshow at the top of the homepage to quickly see different listings. 
+
+
 
 
 ## **Full Feature: Comments**
