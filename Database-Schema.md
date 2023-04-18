@@ -5,9 +5,9 @@
 
 ### Users
 
-```
-GET /api/users/
-```
+
+`GET /api/users/`
+
 * Returns the information for all users
 
 
