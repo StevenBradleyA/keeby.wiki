@@ -2,28 +2,28 @@
 
 ## Full Feature 1: Listings  
 
-  Moreover, . As a seller of mechanical keyboards, 
 
-
-* CREATE I would like to click a button on the nav bar allowing me to create a listing
+### CREATE
+* I would like to click a button on the nav bar allowing me to create a listing
      * I want to list my board on Keeby, so that I can reach a large audience of potential buyers and get the best price for my keyboard.
 
-
-* READ When I click on the site, I would like to browse all the available listings instantly.
+### READ
+* When I click on the site, I would like to browse all the available listings instantly.
      *As a keyboard enthusiast, I want to browse a variety of mechanical keyboards in one place, so that I can easily find and purchase the keyboard of my dreams.
      *I would like to see a display image, price and brief description for each one.
      *I would like to see a slideshow at the top of the homepage to quickly see different listings
-     *I would like to see a display image, price and brief description for each one.
-```bash
-UPDATE As a Seller, I would like to  listings information such as a listing name, price, and description.
-```
-```bash
-DELETE your created listing.
-```
+### UPDATE
+* As a seller, I would like to update my listings information such as a listing name, price, and description by clicking an edit listing button on my specific listing
 
-# Full Feature: Comments  💬
+### DELETE
+* As a seller, I would like the option to delete my listing by clicking a delete listing button on my specific listing 
+
+# Full Feature 2: Comments  💬
 
 ### For a Listing Comment:
+
+
+When I find a keyboard of interest, I want to be able to click on it and be taken to a page that displays more information about the product. Seeing additional photos, description, and comments about the keyboard will help me make an informed decision about whether to purchase the keyboard. As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments. As a member of the Keeby community, I would like to talk to other's about a specific keyboard in the comments and like other user's posts. Additionally, I would like to edit my comments, delete my comments, and delete my like's from other user's comments. 
 
 
 Within the app, the user should be able to interact with comments on each listing. For comments, the user should be able to:
@@ -89,9 +89,6 @@ DELETE a user
 
 
 
-## Homepage
-
-As a keyboard enthusiast, I want to browse a variety of mechanical keyboards in one place, so that I can easily find and purchase the keyboard of my dreams. When I click on the site, I would like to browse all the available listings instantly. I would like to see a display image, price and brief description for each one. Moreover, I would like to see a slideshow at the top of the homepage to quickly see different listings. As a seller of mechanical keyboards, I want to list my board on Keeby, so that I can reach a large audience of potential buyers and get the best price for my keyboard.
 
 ## Navigation Bar
 
@@ -99,6 +96,5 @@ As a user of Keeby, I want to be able to quickly navigate the site at any time u
 
 ## Listing Details
 
-When I find a keyboard of interest, I want to be able to click on it and be taken to a page that displays more information about the product. Seeing additional photos, description, and comments about the keyboard will help me make an informed decision about whether to purchase the keyboard. As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments. As a member of the Keeby community, I would like to talk to other's about a specific keyboard in the comments and like other user's posts. Additionally, I would like to edit my comments, delete my comments, and delete my like's from other user's comments. 
 
 
