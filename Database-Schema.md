@@ -61,7 +61,7 @@
 `GET /api/listings/:id/comments`
 
 * Returns all the likes for every comment on a listing
-** same as GET comments
+     * same as GET comments
 
 
 `POST /api/comments/:id/like`
