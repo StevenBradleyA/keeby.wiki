@@ -1,13 +1,13 @@
 ## **Sign up**
 
-As a new user, I should be able to clearly see a “Sign Up” button which opens a modal.
+As a new user, I would like to be able to make a new account. I would like to see a `Sign Up` button which allows me to fill out my information.
 
-On the sign up modal:
-* Will contain styled fields for preferred username, email, display name, and password.
-* Successful signup will automatically log a user in and redirect to the homepage, where the user will have more permissions.
-* Unsuccessful signup will render descriptive error messages on the form that inform the user how to fix the errors.
-* Upon successful sign up and subsequent login, the user should no longer see the “Sign Up” button.
-* There should be an option on the form to continue as a Demo User.
+On a `Sign Up` modal:
+* I would like to see styled fields for a:
+     * username, email, first name, last name, password, daily driver keyboard, keycaps, switches 
+* For a successful signup I would like to be automatically logged in and redirected to the homepage.
+* For a unsuccessful signup I would like to see an error message on the form telling me how to fix the errors.
+* Upon successful sign up and subsequent login, I would like to see a profile icon instead of a “Sign Up” button.
 ***
 
 ## **Login**
