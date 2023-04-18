@@ -25,12 +25,12 @@ As a logged in user I want to be able to log out of my account through clicking 
 * I would still like to browse the site and click on listings when logged out.
 ***
 
-## **Search Bar**
+##Search Bar
 
-On every page I would like to be able to search for the name of a keyboard so I can see any current listings of my product of interest
+On every page I would like to be able to search for the name of a keyboard so that I can browse listings with the product of my interest.
 
 
-## **Homepage**
+## Homepage
 
 On the homepage I would like to be able to browse all the listings. I would like to see a display image, price and brief description for each one. Additionally, I would like to see a slideshow at the top of the homepage to quickly see different listings. 
 
