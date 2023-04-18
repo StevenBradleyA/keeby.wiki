@@ -70,7 +70,7 @@ CREATE a like on a comment.
 READ all of the current likes on a comment.
 ```
 ```bash
-DELETE comments.
+DELETE your like on a comment.
 ```
 
 # Partial Feature: Users 👥
