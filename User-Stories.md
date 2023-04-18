@@ -1,63 +1,14 @@
-## Sign up
-
-As a new user, I would like to be able to make a new account. I would like to see a `Sign Up` button which allows me to fill out my information.
-
-On a `Sign Up` modal:
-* I would like to see styled fields for a:
-     * username, email, first name, last name, password, daily driver keyboard, keycaps, switches 
-* For a successful signup I would like to be automatically logged in and redirected to the homepage.
-* For a unsuccessful signup I would like to see an error message on the form telling me how to fix the errors.
-* Upon successful sign up and subsequent login, I would like to see a profile icon instead of a “Sign Up” button.
-***
-
-## Login
-
-As an existing user that is currently signed out, I would like to see a `Login` button which allows me to sign into my existing account.
-On a `login` modal:
-* I would like to enter my email and password.
-* When I login I want to be redirected to the home page, where I can see listings.
-* If the login is Unsuccessful I want to see descriptive errors on the form that clearly informs me how to correct them.
-* Upon successful login, I would like to see a user icon instead of a `Login` button.
-***
-## Logout
-
-As a logged in user I want to be able to log out of my account through clicking on a profile icon in the nav bar.
-* I would still like to browse the site and click on listings when logged out.
-***
-
-## Search Bar
-
-On every page I would like to be able to search for the name of a keyboard so that I can browse listings with the product of my interest.
-
-## Profile 
-
 
 ## Homepage
 
-On the homepage I would like to be able to browse all the listings. I would like to see a display image, price and brief description for each one. Additionally, I would like to see a slideshow at the top of the homepage to quickly see different listings. 
+As a keyboard enthusiast, I want to browse a variety of mechanical keyboards in one place, so that I can easily find and purchase the keyboard of my dreams. When I click on the site, I would like to browse all the available listings instantly. I would like to see a display image, price and brief description for each one. Moreover, I would like to see a slideshow at the top of the homepage to quickly see different listings. As a seller of mechanical keyboards, I want to list my board on Keeby, so that I can reach a large audience of potential buyers and get the best price for my keyboard.
+
+## Navigation Bar
+
+As a user of Keeby, I want to be able to quickly navigate the site at any time using a nav bar. As a new user to the site, I would like to see a `sign up` button that allows me to fill out my information. As an existing user, I would like to see a `log in` button that allows me to fill in my pre-existing information. Once, I am logged in I would like to only see a user icon on the nav bar allowing me to see my profile. Additionally as a buyer, I would like to have a `search bar` allowing me to search for any current keyboards I'm interested in. As a user of an auction site, I would like to be able to display information about myself, such as a profile picture, username, and daily keyboard I use. When I click on my profile Icon I would like to see a button allowing me to manage my profile where I could edit my details and delete my account. 
+
+## Listing Details
+
+When I find a keyboard of interest, I want to be able to click on it and be taken to a page that displays more information about the product. Seeing additional photos, description, and comments about the keyboard will help me make an informed decision about whether to purchase the keyboard. As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments. As a member of the Keeby community, I would like to talk to other's about a specific keyboard in the comments and like other user's posts. Additionally, I would like to edit my comments, delete my comments, and delete my like's from other user's comments. 
 
 
-
-## Specific Listing
-## **Full Feature: Comments**
-
-As a signed in user I should see a comments on a listing. 
-* Create a new comment.
-* Read my own and other users comments.
-* Edit my own comment, but not other users comments.
-* Delete my own comments, but not other users comments.
-***
-
-## **Partial Feature: Users**
-
-As a user I should be able to:
-* Update user profile information.
-* Delete a signed in user.
-
-***
-## **Partial Feature: Likes**
-
-Once signed in, the user will be able to like a comment:
-* Create a like for a comment. 
-* Read all others comment likes. 
-* Delete your own like off a comment. 
