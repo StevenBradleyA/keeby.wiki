@@ -8,7 +8,7 @@
 ### My Profile Page
 `GET /my-profile`
 
-### Profile Page
+### User Listings Page
 `GET /users/:id`
 
 
