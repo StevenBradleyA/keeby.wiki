@@ -46,6 +46,9 @@ CREATE new comments on a listing.
 READ comments.
 ```
 ```bash
+DELETE comments.
+```
+```bash
 UPDATE one’s own comment, but not those of others.
 ```
 ```bash
