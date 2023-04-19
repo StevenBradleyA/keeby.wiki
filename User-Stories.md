@@ -18,26 +18,26 @@
 ### DELETE
 * As a seller, I would like the option to delete my listing by clicking a delete listing button on my specific listing 
 
-# Full Feature 2️⃣: Comments  💬
+## Full Feature 2️⃣: Comments  💬
 
 
-Within the app, the user should be able to interact with comments on each listing. For comments, the user should be able to:
+As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments.
 
 ## CREATE 
-* As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments.
-     * I want to be able to click on a box and write a comment on a listing.
-
+* I want to be able to click on a box and write a comment on a listing.
+      * If successful, I should see my new comment added to the bottom of the comments.
 ## READ
 * I would like to read both my comments and other user's comments by scrolling down the page. 
+     * I should be able to see all comments for a specific listing when I click on a listing.
+ 
 
 ## UPDATE
-* I would like the ability to edit my comment by clicking an edit button above my comment. 
+* I would like the ability to edit my comments by clicking an edit button above my comment. 
+     * If successful, I should see my new updated comment. 
 
 ## DELETE 
 * As a user, I want to be able to remove my previously written comment. 
-
-
-
+     * If successful, I should see my new deleted comment disappear as I click the delete button. 
 
 
 # Partial Feature: Liking Comments  👍
