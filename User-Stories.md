@@ -33,7 +33,6 @@ As a user of Keeby, I want to easily communicate with sellers and other users, s
 ## READ
 * I would like to read both my comments and other user's comments by scrolling down the page. 
      * I should be able to see all comments for a specific listing when I click on a listing.
- 
 
 ## UPDATE
 * I would like the ability to edit my comments by clicking an edit button above my comment. 
@@ -44,49 +43,29 @@ As a user of Keeby, I want to easily communicate with sellers and other users, s
      * If successful, I should see my new deleted comment disappear as I click the delete button. 
 
 
-# Partial Feature: Liking Comments  👍
+## Partial Feature: Liking Comments  👍
 
-### For a Workspace:   
+## CREATE 
+* I want to be able to click on a thumbs up button and like a comment.
+      * If successful, I should see the thumbs up change color and the like counter increase.
+## READ
+* I would like to see all the likes displayed on each user's comments by seeing a counter. 
+     * I should be able to see all the comments I have liked by the change in color when scrolling through the comments. 
 
-The app will have workspaces that house channels and direct messages. A user should be able to
-invite all users to a workspace.
+## DELETE 
+* As a user, I want to be able to remove my previously liked comment by clicking the thumbs up again. 
+     * If successful, I should see my the counter decrease and the button return to normal. 
 
-```bash
-CREATE a like on a comment.
-```
-```bash
-READ all of the current likes on a comment.
-```
-```bash
-DELETE your like on a comment.
-```
 
 # Partial Feature: Users 👥
 
 ### For a User:
 
-A user should be able to update and delete their account:
+## DELETE
 
-```bash
-DELETE a signed in User on the dashboard
-```
-```bash
-DELETE a user
-```
+## UPDATE
 
-# Features Following Capstone:
-
-
-
-
-
-
-
-
-
-
-
-
+##
 
 
 ## Navigation Bar
