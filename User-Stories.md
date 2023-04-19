@@ -5,18 +5,22 @@
 
 ### CREATE
 * I would like to click a button on the nav bar allowing me to create a listing
+     * When I click create a listing I want to be taken to a new page where I can enter my listing information. 
+     * If successful, I should be able to search for my new listing or find it by scrolling on the homepage. 
      * I want to list my board on Keeby, so that I can reach a large audience of potential buyers and get the best price for my keyboard.
 
 ### READ
 * When I click on the site, I would like to browse all the available listings instantly.
-     *As a keyboard enthusiast, I want to browse a variety of mechanical keyboards in one place, so that I can easily find and purchase the keyboard of my dreams.
-     *I would like to see a display image, price and brief description for each one.
-     *I would like to see a slideshow at the top of the homepage to quickly see different listings
+     *I would like to see a display image, price and brief description for each keyboard.
+     *I would like to see a slideshow at the top of the homepage to quickly see different listings.
+
 ### UPDATE
 * As a seller, I would like to update my listings information such as a listing name, price, and description by clicking an edit listing button on my specific listing
+     * If successful I should see my listing update with the correct information. 
 
 ### DELETE
 * As a seller, I would like the option to delete my listing by clicking a delete listing button on my specific listing 
+     * If successful, I should no longer be able to search for my listing or see it scrolling on the homepage. 
 
 ## Full Feature 2️⃣: Comments  💬
 
