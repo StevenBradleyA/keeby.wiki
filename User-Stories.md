@@ -1,6 +1,6 @@
 # User Stories
 
-## Full Feature 1: Listings  
+## Full Feature 1️⃣: Listings  
 
 
 ### CREATE
@@ -18,29 +18,24 @@
 ### DELETE
 * As a seller, I would like the option to delete my listing by clicking a delete listing button on my specific listing 
 
-# Full Feature 2: Comments  💬
-
-### For a Listing Comment:
-
-
-When I find a keyboard of interest, I want to be able to click on it and be taken to a page that displays more information about the product. Seeing additional photos, description, and comments about the keyboard will help me make an informed decision about whether to purchase the keyboard. As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments. As a member of the Keeby community, I would like to talk to other's about a specific keyboard in the comments and like other user's posts. Additionally, I would like to edit my comments, delete my comments, and delete my like's from other user's comments. 
+# Full Feature 2️⃣: Comments  💬
 
 
 Within the app, the user should be able to interact with comments on each listing. For comments, the user should be able to:
 
-```bash
-CREATE new comments on a listing. 
-```
-```bash
-READ comments.
-```
-```bash
-UPDATE one’s own comment, but not those of others.
-```
-```bash
-DELETE one’s own comment, but not those of others.
-```
-Comments can add more insight and bring attention to a listing as well as make the user experience more fun.
+## CREATE 
+* As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments.
+     * I want to be able to click on a box and write a comment on a listing.
+
+## READ
+* I would like to read both my comments and other user's comments by scrolling down the page. 
+
+## UPDATE
+* I would like the ability to edit my comment by clicking an edit button above my comment. 
+
+## DELETE 
+* As a user, I want to be able to remove my previously written comment. 
+
 
 
 
