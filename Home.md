@@ -1,4 +1,4 @@
-<h1> Welcome to the keeby wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/> </h1>
+<h1 align="center"> Welcome to the keeby wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="45px"/> </h1>
 
 [Database Schema](https://github.com/StevenBradleyA/keeby/wiki/Database-Schema)
 
